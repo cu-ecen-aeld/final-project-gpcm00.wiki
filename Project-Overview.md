@@ -17,7 +17,7 @@ For the single board computer, this project will use the Raspberry Pi 3 Model B.
 Additional custom made hardware will be use to modulate power, and sense current and velocity.
 
 # Open Source Projects Used
-Yhis project will not use any open source project beyond the base platform buildroot/yocto packages already used in assignments.
+This project will not use any open source project beyond the base platform buildroot/yocto packages already used in assignments.
 
 # Previously Discussed Content
 This project will use the contents discussed in Linux Kernel Programming and Introduction to Yocto Project and Linux System Programming and Introduction to Buildroot.
@@ -40,10 +40,8 @@ Kernel module code will be hosted in in a repository at Kernel_Modules
 Main Application code will be hosted in in a repository at App
 
 
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+# Team project members:
 Gian Moreira - Programmer
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/users/gpcm00/projects/1)
