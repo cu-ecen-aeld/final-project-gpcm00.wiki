@@ -17,6 +17,6 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  				| Gian              | Build Environment Setup (image is loaded to the raspberry pi and working)  |
-| Sprint 1     | :x:       			| Gian              | Start interrept module (at least one GPIO interrupt is working) |
-| Sprint 1     | :x:                | Gian              | Hardware Mapped IOs (once I can configure HW Mapped IO ) |
+| Sprint 1     | :heavy_plus_sign:	| Gian              | Build Environment Setup (image is loaded to the raspberry pi and working)  |
+| Sprint 1     | :x:       		| Gian              | Start interrept module (at least one GPIO interrupt is working) |
+| Sprint 1     | :x:                    | Gian              | Hardware Mapped IOs (once I can configure HW Mapped IO ) |
