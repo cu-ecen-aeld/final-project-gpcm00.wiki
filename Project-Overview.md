@@ -5,7 +5,7 @@ The purpose of this project is to develop system that modulates the power from t
 The goal of the project is for the power modulating module to have as little impact as possible on the performance of the raspberry pi.
 Additional hardware, such as current sensing and event counting are intented to be added in the future.
 
-![Alt text](https://github.com/cu-ecen-aeld/final-project-gpcm00/blob/main/bdiag.jpg "Block Diagram")
+![Alt text](https://github.com/cu-ecen-aeld/final-project-gpcm00/blob/main/images/bdiag.jpg "Block Diagram")
 
 
 # Target Build System
