@@ -20,6 +20,6 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:	| Gian              | Build Environment Setup (image is loaded to the raspberry pi with working ssh)  |
 | Sprint 1     | :heavy_plus_sign:      | Gian              | Start interrupt module (at least one GPIO interrupt is working) |
 | Sprint 1     | :x:                    | Gian              | Hardware Mapped IOs (once I can configure HW Mapped IO ) |
-| Sprint 2     | :x:                    | Gian              | Hardware Mapped IOs (once I can configure HW Mapped IO ) |
-| Sprint 2     | :x:                    | Gian              | Hardware Mapped IOs (once I can configure HW Mapped IO ) |
-| Sprint 2     | :x:                    | Gian              | Hardware Mapped IOs (once I can configure HW Mapped IO ) |
+| Sprint 2     | :x:                    | Gian              | Main app (initial daemon able to configure IO over internet) |
+| Sprint 2     | :x:                    | Gian              | Device driver for the power modulator (able to modulate power) |
+| Sprint 2     | :x:                    | Gian              | Add wifi to image (can ssh and listen to ports over wifi) |
