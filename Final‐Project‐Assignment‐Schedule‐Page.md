@@ -23,5 +23,5 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:     | Gian             | Main app (initial daemon able to configure IO over internet) |
 | Sprint 2     | :heavy_check_mark:     | Gian             | Device driver for the power modulator (able to modulate power) |
 | Sprint 2     | :heavy_check_mark:     | Gian             | Add wifi to image (can ssh and listen to ports over wifi) |
-| Sprint 3     | :heavy_plus_sign:      | Gian             | Finish main code (can send commands over wifi) |
-| Sprint 3     | :x:                    | Gian             | Add ADC driver (can read current in user space) |
+| Sprint 3     | :heavy_plus_sign:      | Gian             | Add ADC driver (can read current in user space) |
+| Sprint 3     | :x:                    | Gian             | Finish main code (can send commands over wifi) |
